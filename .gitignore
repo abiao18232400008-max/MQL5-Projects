@@ -1,0 +1,26 @@
+# MQL5 compiled files
+*.ex5
+
+# MetaTrader build files
+*.comp
+*.set
+
+# Temporary files
+*.bak
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-*
+
+# Ex4 files (compiled MT4 - not used in MT5 but sometimes present)
+*.ex4
+
+# Test results
+TestResults/
+*.xml
